@@ -1782,6 +1782,7 @@ class _ManHinhPhatState extends State<ManHinhPhat> {
               OutlinedButton.icon(
                 key: const Key('nutSapXep'),
                 onPressed: () {
+                  if (!mounted) return;
                   HopDen.thaoTac('Mở Thứ tự dự phòng');
                   moGiuMan(context, (_) => const ManHinhThuTu()); // 1.9.26: đang sắp thứ tự mà video hết → trước bị đóng ngang
                 },
@@ -1802,6 +1803,7 @@ class _ManHinhPhatState extends State<ManHinhPhat> {
               key: const Key('nutThemGiongMoi'),
               style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(46), backgroundColor: MauRap.chu, foregroundColor: MauRap.nen),
               onPressed: () async {
+                if (!mounted) return;
                 Navigator.of(context).popUntil((r) => r is! PopupRoute);
                 await moThemGiong(context);
                 if (mounted && (ModalRoute.of(context)?.isCurrent ?? false)) _moAmLuong();
@@ -1850,7 +1852,7 @@ class _ManHinhPhatState extends State<ManHinhPhat> {
               ),
             ),
           ),
-          nutNgheThu(context, _pp, g.ma, (s) => doi(bao: s)),
+          nutNgheThu(_pp, g.ma, (s) => doi(bao: s)),
           NutGiong(ma: g.ma), // 1.9.18: đổi tên, lên số 1, bỏ
         ]),
       if (loc.length > kToiDaHien)

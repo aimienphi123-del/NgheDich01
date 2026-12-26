@@ -120,7 +120,7 @@ class OTimGiong extends StatelessWidget {
       ]);
 }
 
-Widget nutNgheThu(BuildContext context, PhienPhat pp, String ma, void Function(String) bao) => Builder(
+Widget nutNgheThu(PhienPhat pp, String ma, void Function(String) bao) => Builder(
     builder: (nut) => IconButton(
       key: Key('nghe_$ma'),
       tooltip: Chu.ltNgheThu,
@@ -277,7 +277,7 @@ class _ManHinhThemGiongState extends State<ManHinhThemGiong> {
                               ),
                             ),
                           ),
-                          nutNgheThu(context, _pp, g.ma, (s) => setState(() => _bao = s)),
+                          nutNgheThu(_pp, g.ma, (s) => setState(() => _bao = s)),
                         ]),
                       if (con.length > kToiDaHien)
                         Padding(

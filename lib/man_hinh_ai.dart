@@ -209,7 +209,7 @@ class _ManHinhAiState extends State<ManHinhAi> {
             for (final (i, m) in r.ds.indexed)
               ListTile(
                 title: Text(m),
-                subtitle: kMoHinhNho.hasMatch(m) ? Text(Chu.moHinhNho, style: TextStyle(color: Mau.chuLoi(context))) : (i < 3 ? const Text(Chu.nenDung) : null),
+                subtitle: kMoHinhNho.hasMatch(m) ? Text(Chu.moHinhNho, style: TextStyle(color: Mau.chuLoi(ctx))) : (i < 3 ? const Text(Chu.nenDung) : null),
                 onTap: () => dongBang(ctx, m),
               )
           ],

@@ -1,7 +1,7 @@
 name: dich_song_ngu
 description: Nghe Dịch 01, xem video nước ngoài và nghe tiếng Việt.
 publish_to: 'none'
-version: 1.9.28+89
+version: 1.9.28+90
 
 environment:
   sdk: '>=3.4.0 <4.0.0'
