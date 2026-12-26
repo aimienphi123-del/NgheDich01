@@ -1,0 +1,7 @@
+analyzer:
+  exclude:
+    - build/**
+    - may_tinh/**   # bản máy tính là gói riêng, soát ở may_tinh.yml
+    # bản sao trình phát (third_party): công cụ sinh code pigeon/jnigen của tác giả không dùng trong app
+    - third_party/**
+include: package:flutter_lints/flutter.yaml

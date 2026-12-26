@@ -1,0 +1,36 @@
+name: nghe_dich_01
+description: Nghe Dịch 01 bản máy tính (Windows). Dùng chung màn hình với bản điện thoại (gói dich_song_ngu ở thư mục gốc).
+publish_to: 'none'
+version: 1.9.18+77
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dich_song_ngu:
+    path: ../..
+  media_kit: ^1.2.0
+  media_kit_video: ^2.0.0
+  media_kit_libs_windows_video: ^1.0.0
+  media_kit_libs_linux: ^1.2.0
+  window_manager: ^0.5.0
+  file_selector: ^1.0.0
+  shared_preferences: ^2.3.0
+  shared_preferences_platform_interface: ^2.4.0
+  path_provider_platform_interface: ^2.1.0
+
+dependency_overrides:
+  youtube_player_android:
+    path: ../../third_party/youtube_player_android
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - ../../assets/phien_dich_vien.md

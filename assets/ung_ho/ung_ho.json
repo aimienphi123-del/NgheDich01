@@ -1,0 +1,15 @@
+{
+  "nganHang": "Techcombank",
+  "soTaiKhoan": "19071618615011",
+  "chuTaiKhoan": "BUI TUAN KHANH",
+  "ma": [
+    {
+      "ten": "VietQR",
+      "anh": "techcombank.png"
+    },
+    {
+      "ten": "ZaloPay",
+      "anh": "zalopay.png"
+    }
+  ]
+}
